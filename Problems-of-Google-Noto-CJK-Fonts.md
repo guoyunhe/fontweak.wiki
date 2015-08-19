@@ -1,4 +1,4 @@
-[中文Chinese]
+Other languges: [中文](https://github.com/guoyunhe/font-config-master/wiki/Google-Noto-CJK-%E5%AD%97%E4%BD%93%E7%9A%84%E9%97%AE%E9%A2%98)
 
 Google Noto is one of the largest font sets, which contains sans serif fonts of all languages. Simple Chinese, Traditional Chinese, Japanese, Korean fonts are beautiful, and have 7 types of font weight: demi-light, light, thin, regular, medium, semibold, black.
 
